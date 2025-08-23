@@ -23,6 +23,13 @@ DigitalOcean Droplet Setup
 - Installed dotnet runtime: `sudo apt-get install -y dotnet-runtime-9.0`
 - Installed git via [guide](https://docs.github.com/en/get-started/git-basics/set-up-git)
 
+GitHub Deploy Setup - SSH Keys
+- Generated SSH keys on Windows: `ssh-keygen`
+- Remoted into DO Droplet, opened `./ssh/authorized_keys` file, and added newly generated public key on newline
+  - Tested connecting to Droplet w/PuTTy and newly generated private key file (after converting to .ppk)
+- Went to project repo > Settings > Secrets and variables > Actions > Repository Secrets
+  - added BOT_TOKEN, HOST (droplet IP), KEY (newly generated private key), and USERNAME (droplet username where public key is stored)
+
 
 ## August 18, 2025
 - Refactored the code to use discord.net instead of Netcord since it has more tutorials and more beginner friendly docs
