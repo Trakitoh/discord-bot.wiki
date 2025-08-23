@@ -18,7 +18,7 @@ DigitalOcean Droplet Setup
   - `sudo chown -R <username>:<username>/home/<username>/.ssh`
   - `sudo chmod 600 /home/username/.ssh/authorized_keys`
 - Setup monitoring and alerts via [guide](https://docs.digitalocean.com/products/monitoring/getting-started/quickstart/)
-- Installed dotnet runtime: `sudo apt-get install -y dotnet-runtime-9.0`
+- Installed dotnet runtime: `sudo apt-get update && \ sudo apt-get install -y dotnet-sdk-9.0`
 - Installed git via [guide](https://docs.github.com/en/get-started/git-basics/set-up-git)
 
 GitHub Deploy Setup - SSH Keys
