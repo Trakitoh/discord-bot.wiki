@@ -2,8 +2,6 @@
 
 ## August 23, 2025
 
-### Setting up VPS for discord bot hosting
-
 PuTTYgen SSH Keys Generation
 - Used [tutorial](https://www.ssh.com/academy/ssh/putty/windows/puttygen) for setting up SSH key generation on Windows
 - Installed [PuTTY .msi](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
@@ -28,7 +26,11 @@ GitHub Deploy Setup - SSH Keys
 - Remoted into DO Droplet, opened `./ssh/authorized_keys` file, and added newly generated public key on newline
   - Tested connecting to Droplet w/PuTTy and newly generated private key file (after converting to .ppk)
 - Went to project repo > Settings > Secrets and variables > Actions > Repository Secrets
-  - added BOT_TOKEN, HOST (droplet IP), KEY (newly generated private key), and USERNAME (droplet username where public key is stored)
+  - added BOT_TOKEN (actually just pasted the entire appsettings.json file), HOST (droplet IP), KEY (newly generated private key), and USERNAME (droplet username where public key is stored)
+
+GitHub Actions Workflow
+- Was able to get code to deploy to DO Droplet, however...
+  - GitHub job had to be cancelled manually because once I run the application with `dotnet run`, it keeps running and the GitHub actions script does not move onto the next step
 
 
 ## August 18, 2025
